@@ -1,12 +1,5 @@
 [
   {
-    "time": "2026-08-29T08:43:41.739681+08:00",
-    "new_count": 210,
-    "total_now": 43697,
-    "sources_checked": 1807,
-    "duration_seconds": 366.68
-  },
-  {
     "time": "2026-08-29T14:49:12.109032+08:00",
     "new_count": 89,
     "total_now": 43786,
@@ -698,5 +691,12 @@
     "total_now": 72174,
     "sources_checked": 3634,
     "duration_seconds": 241.32
+  },
+  {
+    "time": "2026-11-29T14:57:05.125725+08:00",
+    "new_count": 142,
+    "total_now": 72316,
+    "sources_checked": 3634,
+    "duration_seconds": 395.19
   }
 ]
