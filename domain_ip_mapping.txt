@@ -467,6 +467,9 @@ chain-proxy-tutorial-cx04xdks.devinapps.com -> 44.239.140.137 -> 44.239.140.0/24
 chain-proxy-tutorial-cx04xdks.devinapps.com -> 44.240.214.9 -> 44.240.214.0/24
 chain-proxy-tutorial-cx04xdks.devinapps.com -> 44.241.255.160 -> 44.241.255.0/24
 chain-proxy-tutorial-cx04xdks.devinapps.com -> 44.242.27.238 -> 44.242.27.0/24
+chain-proxy-tutorial-cx04xdks.devinapps.com -> 44.242.55.204 -> 44.242.55.0/24
+chain-proxy-tutorial-cx04xdks.devinapps.com -> 44.246.17.176 -> 44.246.17.0/24
+chain-proxy-tutorial-cx04xdks.devinapps.com -> 52.11.20.145 -> 52.11.20.0/24
 chain-proxy-tutorial-cx04xdks.devinapps.com -> 52.13.71.249 -> 52.13.71.0/24
 chain-proxy-tutorial-cx04xdks.devinapps.com -> 52.25.180.162 -> 52.25.180.0/24
 chain-proxy-tutorial-cx04xdks.devinapps.com -> 52.27.202.18 -> 52.27.202.0/24
@@ -925,6 +928,7 @@ rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 35.174.51.159 ->
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 35.174.52.174 -> 35.174.52.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 44.193.111.232 -> 44.193.111.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 44.193.173.81 -> 44.193.173.0/24
+rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 44.193.36.153 -> 44.193.36.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 44.193.67.181 -> 44.193.67.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 44.194.112.29 -> 44.194.112.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 44.194.248.152 -> 44.194.248.0/24
@@ -1031,6 +1035,7 @@ rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.44.73.97 -> 5
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.45.109.156 -> 52.45.109.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.45.146.132 -> 52.45.146.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.45.212.89 -> 52.45.212.0/24
+rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.45.22.237 -> 52.45.22.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.45.220.88 -> 52.45.220.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.45.247.240 -> 52.45.247.0/24
 rd6fuk6utwt2kutotbu3p66e6a0surrz.lambda-url.us-east-1.on.aws -> 52.5.128.88 -> 52.5.128.0/24
