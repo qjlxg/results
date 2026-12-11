@@ -39,6 +39,7 @@ sub.240202.xyz
 sub1.658658.xyz
 subikun.nyc.mn
 thechatgpt.top
+vpn.cyedu.xyz
 warp.neobirdfly.eu.org
 workers.dev
 wwz.im
