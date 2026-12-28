@@ -1,5 +1,5 @@
 # Auto-generated cloud provider blacklist
-# Updated: 2026-12-27T17:42:09.502225+08:00
+# Updated: 2026-12-28T18:41:25.262414+08:00
 # Total: 9166
 # Sources: Cloudflare / AWS / GCP / Azure
 #
